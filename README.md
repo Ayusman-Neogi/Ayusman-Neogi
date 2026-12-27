@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I am Ayusman-Neogi 
 
-<!--
-**Ayusman-Neogi/Ayusman-Neogi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI Engineer | Incoming CSE (Data Science) Student
 
-Here are some ideas to get you started:
+I'm passionate about programming, technology, and building intelligent systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Technologies I Know
+- Python
+
+##  Currently Learning
+- C Programming
+- Java Programming
+- Web Development
+- Git & GitHub
+
+##  Future Learning Goals
+
+### Data Science & Mathematics
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Statistics
+- Probability
+- Hypothesis Testing
+- A/B Testing
+- Linear Algebra
+- Calculus
+- SQL
+- Power BI
+
+### Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Generative AI
+- Agentic AI
+- MLOps
+- AgenticOps
