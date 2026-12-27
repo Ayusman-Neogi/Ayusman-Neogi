@@ -1,6 +1,6 @@
 # Hi, I am Ayusman-Neogi 
 
-### Aspiring AI Engineer | Incoming CSE (Data Science) Student
+### Aspiring AI Engineer | CSE (Data Science) Student
 
 I'm passionate about programming, technology, and building intelligent systems.
 
